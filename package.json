@@ -1,6 +1,6 @@
 {
   "name": "config-disassembler",
-  "version": "5.0.2",
+  "version": "5.0.3",
   "description": "Node.js bindings for the Rust config-disassembler crate (XML disassemble/reassemble).",
   "author": "Matt Carvin",
   "license": "MIT",

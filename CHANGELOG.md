@@ -5,6 +5,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [5.0.3](https://github.com/mcarvin8/config-disassembler-node/compare/v5.0.2...v5.0.3) (2026-12-24)
+
+
+### Bug Fixes
+
+* **rust:** bump config-disassembler from 0.12.3 to 0.12.4 in the config-disassembler group ([#137](https://github.com/mcarvin8/config-disassembler-node/issues/137)) ([1bb301f](https://github.com/mcarvin8/config-disassembler-node/commit/1bb301f7d81611174dfc413560b2b3cf16153dc5))
+
 ## [5.0.2](https://github.com/mcarvin8/config-disassembler-node/compare/v5.0.1...v5.0.2) (2026-11-18)
 
 
