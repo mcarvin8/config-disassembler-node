@@ -44,12 +44,12 @@
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
-    "@napi-rs/cli": "3.11.1",
-    "@types/node": "26.6.11",
-    "fast-check": "4.11.0",
+    "@napi-rs/cli": "3.13.0",
+    "@types/node": "26.6.12",
+    "fast-check": "5.0.1",
     "husky": "9.1.7",
     "ls-engines": "0.10.1",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitest": "5.1.2"
   },
   "repository": {
